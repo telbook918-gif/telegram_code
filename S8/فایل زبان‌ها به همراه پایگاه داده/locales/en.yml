@@ -1,0 +1,3 @@
+en:
+  welcome: "Hello, %{name}! Welcome to the bot!"
+  language_changed: "Language changed to English!"
